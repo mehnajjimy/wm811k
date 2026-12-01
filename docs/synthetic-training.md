@@ -22,10 +22,10 @@ It scores 0.454 macro-F1 (0.422 to 0.473) on real wafers. Macro-F1 averages the 
 
 It catches most defect types. Recall, the share of a class the model finds, is:
 
-- Random: 0.97
-- Edge-Ring: 0.88
-- Donut: 0.76
-- Scratch: 0.73
+- Densely scattered failures: 0.97
+- Outer rings: 0.88
+- Mid-radius rings: 0.76
+- Scratches: 0.73
 
 It passes only 0.4% of defects as clean.
 

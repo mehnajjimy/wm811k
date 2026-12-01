@@ -21,11 +21,11 @@ The first time, I looked at each map after seeing both models' calls. Then I re-
 
 ## What changed and why
 
-Most of the change is wafers I'd first called clean that do show the labelled pattern when I look without the models' answer next to it. My two passes agree on the kind of verdict for only 12 of the 24.
+Most of the change is wafers I'd first called clean that do show the labeled pattern when I look without the models' answer next to it. My two passes agree on the kind of verdict for only 12 of the 24.
 
 So these maps really are ambiguous, and my first pass was anchored on the models. I'm treating the re-review as the record.
 
-In the re-review, 5 of the 10 wrong labels should be Edge-Loc (2 were labelled Loc and 3 none). That's the same blurry line Claude Opus 5.5 struggles with in the [vision-language model test](vlm.md).
+In the re-review, 5 of the 10 wrong labels should be failures concentrated along one edge. Of those 5, 2 were labeled localized patches and 3 were labeled clean. That's the same blurry line Claude Opus 5.5 struggles with in the [vision-language model test](vlm.md).
 
 ## Effect on the scores
 
